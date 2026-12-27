@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bản đồ 4 ga</title>
+<meta name="claude:search" content="Trang mở đầu hướng dẫn đọc đề và sáu phiếu học tập Toán 9 dạng sơ đồ tương tác về bài toán chuyển động, có hình minh họa đề và lời giải đủ 28 cách: 16 cách lập phương trình, 12 cách lập hệ. Học sinh kéo thanh trượt, chạm vào ga và đường trên bản đồ kiểu tàu điện để biểu diễn đại lượng, lập phương trình và hệ phương trình, tìm lỗi sai, giải bài toán. Nền trắng, sơ đồ nét mảnh màu xanh, đường chưa đi màu cam. Có thanh chuyển mục cho điện thoại. Interactive motion word problem worksheet, metro map diagram.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15181d);--ink:light-dark(#1c2430,#e8ebef);--mut:light-dark(#566171,#a5afbc);--soft:light-dark(#f4f6f8,#1f242b);--rule:light-dark(#d5dce4,#38414d);--p:light-dark(#1559a6,#7db4f0);--pt:light-dark(#e6effa,#1c3350);--a:light-dark(#bf420d,#ff9a62);--at:light-dark(#fdf0e8,#3a251a);--ok:light-dark(#17694a,#6fcf9f);--no:light-dark(#b3261e,#ff9b93)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:920px;margin:auto;padding:0 max(18px,env(safe-area-inset-right,0px)) 0 max(18px,env(safe-area-inset-left,0px))}
+h1{font-size:20px;line-height:1.2;margin:0;font-weight:800}h2{font-size:clamp(25px,4vw,32px);line-height:1.2;margin:0 0 8px;font-weight:800}h3{font-size:17px;margin:28px 0 10px;font-weight:600}
+p{margin:0 0 14px;max-width:66ch}
+button,select,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px}button:disabled{cursor:default}
+button,a,summary,[role=button],input{touch-action:manipulation;-webkit-tap-highlight-color:transparent}.map,.chip{user-select:none;-webkit-user-select:none}
+:focus-visible{outline:2px solid var(--p);outline-offset:2px}
+.b,.g{border-radius:8px;padding:9px 18px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:46px}.b{background:var(--p);color:var(--bg);border:1px solid var(--p)}.g{background:none;border:1px solid var(--rule);color:inherit}.b:disabled,.g:disabled{opacity:.4}
+.f{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.2;font-size:.88em;margin:0 2px}.f>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px 1px}.f>span:last-child{padding:1px 3px 0}
+.m{font-family:Cambria,"STIX Two Math","Times New Roman",serif;font-size:1.1em;white-space:nowrap}.m i{font-style:italic}sub,sup{font-size:.68em;line-height:0}
+.say{margin:16px 0;max-width:none;color:var(--mut);min-height:26px}.say.ok{color:var(--ok);font-weight:600}.say.no{color:var(--no);font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+section{display:none;scroll-margin-top:200px;padding:32px 0 40px}section.on{display:block}
+header{border-bottom:1px solid var(--rule);padding-top:env(safe-area-inset-top,0px)}header .w{display:flex;align-items:center;gap:28px;min-height:64px}
+nav{display:flex;gap:4px;flex:1;justify-content:flex-end}nav a{color:var(--mut);text-decoration:none;font-size:13.5px;font-weight:600;padding:22px 8px 19px;border-bottom:3px solid transparent;white-space:nowrap}nav a[aria-current]{color:var(--p);border-color:var(--p)}
+.map{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.2fr);max-width:680px;margin:20px auto}
+.st{border:1.5px solid var(--rule);border-radius:12px;background:var(--bg);min-height:92px;padding:8px 5px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:clamp(15px,2.5vw,19px);line-height:1.25;width:100%;text-align:center;z-index:1}
+.st small{font-size:13px;margin-bottom:5px;color:var(--mut)}.st.x{background:var(--pt);border-color:var(--p)}.st.q{border-style:dashed}
+.rd{position:relative;border:0;background:none;padding:12px 0;min-height:98px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;--c:var(--p);width:100%}
+.rd::before{content:"";position:absolute;background:var(--c);inset:calc(50% - 1.5px) 0 auto;height:3px}.rd.v::before{inset:0 auto 0 calc(50% - 1.5px);width:3px;height:auto}
+.rd b{position:relative;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--bg);color:var(--c);border:2px solid var(--c);font-size:14px;font-weight:600}
+.rd span.l{position:relative;background:var(--bg);padding:2px 5px;font-size:clamp(14px,2.2vw,16px);line-height:1.25}
+.rd:not(.v){min-height:120px}.rd:not(.v) b{position:absolute;top:calc(50% - 14px)}.rd:not(.v) span.l{position:absolute;top:calc(50% + 17px)}
+.rd.todo{--c:light-dark(#aab6c4,#5a6776)}.rd.todo span.l{color:var(--mut)}.rd.left{--c:var(--a)}.rd.left span.l{color:var(--a);font-weight:600}.rd.left::before{background:repeating-linear-gradient(90deg,var(--c) 0 9px,transparent 9px 15px)}.rd.v.left::before{background:repeating-linear-gradient(var(--c) 0 9px,transparent 9px 15px)}
+.slot{border:1.5px dashed var(--rule);border-radius:6px;background:var(--bg)}.rd .slot{min-width:84px;min-height:32px;display:grid;place-items:center;color:var(--mut)}.pick2 .slot{border-color:var(--p);background:var(--pt);color:var(--p)}
+.mid{display:grid;place-items:center;text-align:center;font-size:14px;color:var(--mut);padding:4px}
+.chip{background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:6px 14px}.chip[aria-pressed=true]{background:var(--p);color:var(--bg);border-color:var(--p)}.chip:disabled{opacity:.35}
+.eq{font-size:clamp(20px,4vw,26px);text-align:center;padding:20px 8px;background:var(--at);border-radius:12px;margin:16px 0;overflow-x:auto}.eq small{display:block;font-size:15px;margin-top:10px;color:var(--mut)}
+.vv{display:flex;gap:12px;align-items:center}.vv button{width:48px;flex:none;font-size:20px;padding:0}.vv input{flex:1;height:44px;accent-color:var(--p)}
+.race{margin:16px 0;font-size:15px}.race div.t{height:30px;background:var(--soft);border-radius:4px;position:relative;margin:4px 0 14px}.race i{position:absolute;inset:0 auto 0 0;background:var(--p);color:var(--bg);font-style:normal;font-weight:600;font-size:14px;line-height:30px;padding:0 10px;white-space:nowrap;overflow:hidden;border-radius:4px}.race .t2 i{background:light-dark(#5d6b7d,#a5b2c2)}.gap{position:absolute;top:0;bottom:0;border:2px dashed var(--a);border-left:0}
+.big{font-size:22px;font-weight:800;color:var(--a)}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin:20px 0}.flow button{position:relative;background:var(--bg);border:1.5px solid var(--rule);border-radius:12px;padding:14px 8px;text-align:center;min-height:150px;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center}.flow small{font-size:13px;color:var(--mut)}.flow button+button::before{content:"";position:absolute;left:-27px;width:26px;top:50%;height:2px;background:var(--rule)}.flow .bad{border-color:var(--a);background:var(--at)}
+.pick button{padding:9px 14px}.pick button.done{color:var(--ok)}.pick button[aria-pressed=true]{border-color:var(--p);background:var(--pt);color:var(--p)}
+.opt{display:grid;gap:8px;max-width:640px}.opt button{text-align:left;justify-content:flex-start;font-weight:400}
+table{border-collapse:collapse;width:100%;margin:8px 0 16px;table-layout:fixed}td,th{border-bottom:1px solid var(--rule);text-align:center;padding:4px;height:46px;font-size:15px}th{font-weight:600}td{color:var(--mut)}td.y{padding:0;color:var(--ok)}td.y button{all:unset;cursor:pointer;display:block;width:100%;line-height:44px;font-weight:600}
+.sum{table-layout:auto}.sum td{text-align:left;padding:9px 6px;color:inherit}.sum td:first-child{width:48px}.sum td button{all:unset;cursor:pointer;color:var(--p);font-weight:600;min-height:32px;padding:4px 8px}td button:focus-visible{outline:2px solid var(--p)!important}
+.tl{display:flex;gap:4px;margin:6px 0 16px}.tl>*{border:0;color:inherit;background:var(--soft);min-height:68px;display:grid;place-items:center;text-align:center;padding:6px;font-size:15px;border-radius:6px}.tl .slot{border:1.5px dashed var(--rule);background:var(--bg)}
+.ans{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:18px 0}.ans input{display:block;width:150px;height:46px;font-size:17px;border:1px solid var(--mut);border-radius:8px;background:var(--bg);padding:4px 12px;margin-top:4px}
+.de{margin:0 0 18px}.scene{border:1px solid var(--rule);border-radius:12px;overflow:hidden;background:light-dark(#eef5fa,#1b2733)}
+.ends{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;padding:12px 14px 0;min-height:100px}.ends svg{width:clamp(84px,19vw,150px);height:auto;display:block}.ends figure{margin:0;font-weight:600;font-size:14px}.ends figure:last-child{text-align:right}.ends figure:last-child svg{margin-left:auto}.ends figcaption{margin-bottom:4px;max-width:34vw;line-height:1.25}
+.dist{flex:1;text-align:center;font-weight:600;align-self:center;border-bottom:1.5px solid currentColor;padding-bottom:2px}
+.lane{position:relative;height:70px;background:var(--soft);border-top:1px solid var(--rule)}.lane.wa{background:light-dark(#d9eaf5,#1f3d54)}.lane em{position:absolute;right:12px;top:8px;font-style:normal;font-size:14px;text-align:right}.lane .mv{position:absolute;bottom:4px;left:0;width:clamp(76px,13vw,104px)}.mv svg{display:block;width:100%;height:auto}.lane.bk .mv{left:auto;right:0}.lane.bk .mv svg{transform:scaleX(-1)}.lane.bk em{right:auto;left:12px;text-align:left}.lane.ct em{left:50%;right:auto;top:50%;transform:translate(-50%,-50%);text-align:center;width:min(190px,48%);line-height:1.3}
+.go{margin:12px 8px 0 0}.gm{color:var(--mut)}
+.wr{display:flex;align-items:center;gap:8px;margin:8px 0}.wr>span{width:84px;flex:none}.wr button{width:50px;height:46px;padding:0;border:1px solid var(--rule);border-radius:8px;background:var(--bg)}.wr .got{color:var(--ok);font-weight:600}.wr button[aria-pressed=true]{background:var(--p);color:var(--bg);border-color:var(--p)}
+.seg{display:flex;border:1px solid var(--rule);border-radius:10px;padding:3px;max-width:440px;margin:16px 0}.seg button{flex:1;border:0;border-radius:7px;background:none;font-weight:600;padding:8px 6px}.seg button[aria-pressed=true]{background:var(--pt);color:var(--p)}
+.sol{list-style:none;padding:0;margin:20px 0}.sol li{padding:12px 0;border-top:1px solid var(--rule);line-height:1.9}.sol li>b{display:block;line-height:1.5;font-weight:600}.scroll{overflow-x:auto}.sys{display:inline-block;border-left:2px solid;border-radius:12px;padding-left:12px;text-align:left}.sys>span{display:block;margin:5px 0}
+.read{font-size:clamp(18px,2.4vw,21px);line-height:1.95;max-width:none;margin:14px 0 20px}.read [role=button]{cursor:pointer;border-bottom:2px solid var(--p);padding:1px 2px}.read [aria-pressed=true]{background:var(--pt);color:var(--p)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 40px;align-items:start}.duo .map{margin:0;max-width:none}.duo h3{margin-top:0}
+.kv{list-style:none;padding:0;margin:0 0 14px}.kv li{padding:7px 0}.kv li>b:first-child{display:block;font-weight:600}
+.jobs{list-style:none;padding:0;margin:0 0 14px}.jobs li{display:grid;grid-template-columns:28px minmax(0,1fr);padding:9px 0}.jobs a{color:var(--p);font-weight:600;text-decoration:none}.jobs p{margin:0;max-width:none}.jobs b{font-weight:600}
+summary{list-style:none;cursor:pointer;min-height:50px;display:flex;align-items:center;font-weight:600}summary::-webkit-details-marker{display:none}summary::after{content:"";width:8px;height:8px;border:solid var(--mut);border-width:0 2px 2px 0;transform:rotate(45deg);margin:-4px 4px 0 14px;flex:none}details[open]>summary::after{transform:rotate(-135deg);margin-top:4px}.ac{border-top:1px solid var(--rule)}.ac summary::after{margin-left:auto}
+.nxt{margin-top:8px;padding-bottom:28px}
+footer{border-top:1px solid var(--rule);padding:16px 0 32px;font-size:14px;color:var(--mut);display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}footer button{border:0;background:none;color:var(--mut);text-decoration:underline;padding:0}
+.bar{display:none}
+.menu{border:0;border-radius:16px 16px 0 0;padding:14px 18px calc(16px + env(safe-area-inset-bottom,0px));margin:auto 0 0;width:100%;max-width:none;background:var(--bg);color:var(--ink);max-height:88%}.menu::backdrop{background:#0007}.menu h2{font-size:18px;display:flex;justify-content:space-between;align-items:center}.menu a{display:flex;gap:14px;align-items:center;min-height:54px;border-top:1px solid var(--rule);color:inherit;text-decoration:none}.menu a b{width:20px;color:var(--mut);font-weight:600}.menu a span{flex:1;display:flex;justify-content:space-between;gap:10px;align-items:center}.menu a small{font-size:14px;color:var(--mut)}.menu a[aria-current]{color:var(--p);font-weight:600}
+@media(max-width:860px){header .w{display:block;padding-top:14px}nav{justify-content:space-between;gap:0}nav a{padding:10px 3px;font-size:13px}}
+@media(max-width:680px){.duo{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){
+body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}
+header nav{display:none}header .w{padding-top:13px;padding-bottom:13px;min-height:0}
+section{padding:20px 0 24px}
+.bar{display:flex;position:fixed;inset:auto 0 0;z-index:9;background:var(--bg);border-top:1px solid var(--rule);padding:6px max(10px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px));gap:6px}.bar>*{min-height:52px;border:0;background:none;display:grid;place-items:center;align-content:center;text-decoration:none;color:var(--p)}.bar a{width:56px;flex:none;font-size:30px;line-height:1}.bar a.off{visibility:hidden}.bar button{flex:1;color:var(--ink);line-height:1.25;font-weight:600}.bar button small{display:block;font-size:13px;font-weight:400;color:var(--mut)}
+.nxt{display:none}
+.tray{position:sticky;bottom:calc(64px + env(safe-area-inset-bottom,0px));z-index:3;background:var(--bg);margin:0 -18px;padding:10px 18px 12px;border-top:1px solid var(--rule);display:flex;flex-direction:column}.tray .say{margin:0 0 8px;order:-1;font-size:15px;line-height:1.45}.tray .row{margin:0;gap:8px}.tray .chip{padding:4px 11px;font-size:15px}.tray .opt button{padding:8px 12px;font-size:15px;line-height:1.35}.tray>.b{align-self:flex-start}
+.map{margin:12px 0}.rd{min-height:86px;padding:8px 0}.rd:not(.v){min-height:110px}.st{padding:6px 3px}.st small{line-height:1.2;padding:0 5px}
+.pick{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.pick button{padding:4px 0;font-size:15px}
+.flow{grid-template-columns:minmax(0,1fr);gap:16px;margin:14px 0}.flow button{min-height:72px;padding:8px}.flow button+button::before{left:50%;width:2px;top:-18px;height:17px}
+.duo .map{order:-1}.tl .slot{padding:4px 2px;font-size:14px}.ans label{flex:1 1 130px}.ans input{width:100%}.ans .b,.ans .g{flex:1 0 130px}.eq{padding:16px 4px}.sum .m{font-size:1em}
+}
+@media(max-width:640px) and (max-height:480px){.tray{position:static}}
+@media(max-width:400px){.st .m{font-size:.92em}.st .f{margin:0 1px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head><body>
+<header><div class="w"><h1>Bản đồ 4 ga</h1><nav aria-label="Các mục"><a href="#p0">Đọc đề</a><a href="#p1">1. Vẽ bản đồ</a><a href="#p2">2. Tìm lối ra</a><a href="#p3">3. Bác sĩ lời giải</a><a href="#p4">4. Hai ẩn</a><a href="#p5">5. Chinh phục</a><a href="#p6">6. 28 cách giải</a></nav></div></header>
+<main class="w">
+<section id="p0"><h2>Đọc đề từng câu</h2>
+<p>Chạm vào từng câu gạch chân để xem câu đó cho biết gì. Mỗi ga trên sơ đồ là một đại lượng chưa biết. Mỗi đường là một mối liên hệ.</p>
+<div id="rd"></div>
+<div style="margin-top:28px"><details class="ac"><summary>Bốn chỗ dễ hiểu nhầm</summary><ul class="kv"><li><b>"Đến trước 25 phút"</b>25 phút là phần chênh giữa hai thời gian. Đề không cho thời gian xe khách đi.</li><li><b>"Lớn hơn 20 km/h"</b>20 km/h là phần chênh giữa hai vận tốc. Đề không cho vận tốc xe tải.</li><li><b>Xe nhanh hơn đi hết ít thời gian hơn</b>Lấy thời gian xe tải trừ thời gian xe khách.</li><li><b>Phút và giờ</b>Vận tốc tính bằng km/h nên phải đổi 25 phút thành 5/12 giờ.</li></ul></details>
+<details class="ac" id="sg"><summary>Hướng dẫn cho học sinh</summary><p>Chuẩn bị giấy nháp và bút. Khi em chọn sai, trang giải thích vì sao sai.</p><ol class="jobs" id="jb"></ol></details>
+<details class="ac" id="tg"><summary>Hướng dẫn cho giáo viên</summary><ul class="kv"><li><b>Tiết 1</b>Chiếu mục Đọc đề (5 phút). Làm chung mục 1, học sinh dự đoán trước khi kéo (15 phút). Mục 2 chia 4 nhóm, mỗi nhóm đặt ẩn ở một ga (20 phút). Gộp kết quả thành 16 cách (5 phút).</li><li><b>Tiết 2</b>Mục 3 làm theo cặp (20 phút). Viết một bài giải hoàn chỉnh ra vở (15 phút). Đối chiếu với mục 6 (10 phút).</li><li><b>Tiết 3 hoặc ở nhà</b>Mục 4 dành cho học sinh khá, giỏi. Mục 5 học sinh tự chọn bài.</li><li><b>Học sinh chưa viết được biểu thức</b>Mở Tùy chọn ở mục 2 và bỏ chọn ô Tự chọn biểu thức. Trang sẽ điền sẵn biểu thức.</li><li><b>Câu hỏi gợi mở</b>Em đã dùng những đường nào? Còn đường nào chưa dùng?</li><li><b>Lưu ý</b>Mục 6 có lời giải, nên mở sau mục 2 và 4. Bài làm lưu trên máy của từng em. Nếu nhiều em dùng chung máy, bấm Xóa bài làm ở cuối trang trước khi đổi lượt.</li></ul></details></div>
+</section>
+
+<section id="p1"><h2>Vẽ bản đồ</h2>
+<div id="d1"></div>
+<h3>Thử một vận tốc</h3>
+<label for="sl">Vận tốc xe khách: <b id="sv"></b></label><div class="vv"><button class="g" id="sm" aria-label="Giảm 10 km/h">−</button><input id="sl" type="range" min="50" max="140" step="10"><button class="g" id="sp" aria-label="Tăng 10 km/h">+</button></div>
+<div class="race"><span id="n1"></span><div class="t"><i id="b1"></i><span class="gap" id="gp"></span></div><span id="n2"></span><div class="t t2"><i id="b2"></i></div></div>
+<div class="big" id="gv"></div><p id="gs" class="say" aria-live="polite"></p>
+<h3>Đặt mối liên hệ lên sơ đồ</h3><p>Có 4 thẻ đúng và 2 thẻ thừa.</p>
+<div id="t1"></div></section>
+
+<section id="p2"><h2>Đi tìm lối ra</h2><p>Đặt x ở một ga rồi đi qua 3 đường. Đường chưa đi cho phương trình.</p>
+<div id="d2"></div><div id="e2"></div><details class="ac"><summary>Tùy chọn</summary><div class="row"><label for="pb">Bài toán</label><select id="pb" class="g"></select><label class="row" style="margin:0"><input type="checkbox" id="qz" style="width:22px;height:22px"> Tự chọn biểu thức</label></div></details></section>
+<section id="p3"><h2>Bác sĩ lời giải</h2><p>Mỗi ca là một lời giải có lỗi. Chạm vào bước sai đầu tiên, rồi chọn cách sửa.</p><div id="d3"></div><div class="row pick" id="cs"></div><div id="e3"></div></section>
+
+<section id="p4"><h2>Hai ẩn, hai đường</h2><p>Đặt x và y ở hai ga rồi đi qua 2 đường. Hai đường chưa đi cho hệ phương trình.</p><div id="d4"></div><div id="e4"></div></section>
+<section id="p5"><h2>Chinh phục</h2><p>Đặt mối liên hệ lên sơ đồ, giải ra giấy rồi nhập đáp số.</p><div class="row pick" id="ps"></div><div id="e5"></div></section>
+<section id="p6"><h2>28 cách giải</h2><p>Lời giải từng bước của 28 cách cho cùng một bài toán. Số màu xanh lá là cách em đã tìm được.</p><div id="d6"></div><div id="wp"></div><div id="wd"></div><details class="ac"><summary>Bảng tổng hợp 28 cách</summary><div id="ws"></div></details></section>
+<div class="nxt" id="nz"></div>
+<footer><span>Mở khóa 28 lối ra chuyển động. Toán 9. CC BY-NC 4.0</span><button id="rs">Xóa bài làm trên máy này</button></footer>
+</main>
+<div class="bar"><a id="bp" aria-label="Mục trước">‹</a><button id="bm" aria-haspopup="dialog"></button><a id="bn" aria-label="Mục tiếp theo">›</a></div>
+<dialog class="menu" id="mn" aria-label="Chọn mục"><h2>Chọn mục <button class="g" id="mx">Đóng</button></h2><div id="ml"></div></dialog>
+<script>{
+const $=i=>document.getElementById(i),F=(a,b)=>`<span class="f"><span>${a}</span><span>${b}</span></span>`,M=s=>`<span class="m">${s}</span>`,
+N={v1:'<i>v</i><sub>1</sub>',v2:'<i>v</i><sub>2</sub>',t1:'<i>t</i><sub>1</sub>',t2:'<i>t</i><sub>2</sub>'},X='<i>x</i>',Y='<i>y</i>',
+LB={v1:'Vận tốc xe 1',v2:'Vận tốc xe 2',t1:'Thời gian xe 1',t2:'Thời gian xe 2'},K=['v1','v2','t1','t2'],
+R={1:['v1','v2'],2:['v1','t1'],3:['v2','t2'],4:['t1','t2']},C={1:'①',2:'②',3:'③',4:'④'},
+PB=[{S:100,d:20,m:25,T:F(5,12),q:5/12},{S:120,d:10,m:24,T:F(2,5),q:.4},{S:90,d:15,m:30,T:F(1,2),q:.5}];
+let S={c2:{},c4:{},c3:[],c5:[],v:60,pb:0,qz:true};
+try{S={...S,...JSON.parse(localStorage.bd4ga||'{}')}}catch{}
+let onsave=()=>{};const save=()=>{try{localStorage.bd4ga=JSON.stringify(S)}catch{}onsave()},say=(e,t,c='')=>{e.className='say '+c;e.innerHTML=t},
+shuf=a=>{a=[...a];for(let i=a.length;i;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+
+const small=()=>matchMedia('(max-width:640px)').matches,
+keep=(box,q='.map')=>{if(!small())return;const e=box.querySelector(q),t=box.querySelector('.tray');if(!e||!t)return;const a=e.getBoundingClientRect(),b=t.getBoundingClientRect().top;if(a.bottom>b-4||a.top<0)scrollBy({top:a.top-10,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+// so do 4 ga: st, rd la noi dung tung o
+const map=(st,rd,mid='')=>{const s=k=>`<button class="st ${st[k].c||''}" data-s="${k}">${st[k].l?`<small>${st[k].l}</small>`:''}<span>${st[k].h}</span></button>`,
+ r=n=>`<button class="rd r${n} ${n==2||n==3?'v':''} ${rd[n].c||''}" data-r="${n}" aria-label="Đường ${n}"><b>${n}</b><span class="l">${rd[n].h}</span></button>`;
+ return `<div class="map">${s('v1')}${r(1)}${s('v2')}${r(2)}<div class="mid">${mid}</div>${r(3)}${s('t1')}${r(4)}${s('t2')}</div>`};
+
+// dan the len duong / o trong
+function chips(box,draw,list,n,done,ready,after){const put={};let cur=null;const order=shuf(list.map((_,i)=>i));let msg=['Chạm một thẻ.',''];
+ const go=()=>{const slot=i=>put[i]!=null?M(list[put[i]]):`<span class="slot">?</span>`;
+  box.classList.toggle('pick2',cur!=null);const fin=Object.keys(put).length==n;box.innerHTML=draw(slot,ready||fin)+`<div class="tray"><div class="row" ${fin?'hidden style="display:none"':''}>${order.map(i=>`<button class="chip" data-c="${i}" aria-pressed="${cur===i}" ${Object.values(put).includes(i)?'disabled':''}>${M(list[i])}</button>`).join('')}</div><p class="say ${msg[1]}" aria-live="polite">${msg[0]}</p></div>`;
+  box.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{cur=+b.dataset.c;msg=['Chạm vào vị trí của thẻ trên sơ đồ.',''];go();keep(box,box.querySelector('.map')?'.map':'.tl:last-of-type')});
+  box.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{const p=+b.dataset.r-1;if(put[p]!=null)return;if(cur==null){msg=['Chạm một thẻ trước.',''];return go()}
+   if(cur===p){put[p]=p;msg=['Đúng.','ok'];if(Object.keys(put).length==n){msg=[done,'ok'];after&&after()}}else msg=[cur>=n?'Đây là thẻ thừa. Xem lại xe nào đi lâu hơn và đơn vị thời gian.':'Chưa đúng. Đường này nối hai đại lượng nào?','no'];cur=null;go()})};
+ if(ready)for(let i=0;i<n;i++)put[i]=i,msg=[done,'ok'];go()}
+
+// hinh minh hoa de
+const W=(x,y=60,r=11)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#17181c"/><circle cx="${x}" cy="${y}" r="${r*.45}" fill="#c9c8c1"/>`,sv=(b,h)=>`<svg viewBox="0 0 ${b}" aria-hidden="true">${h}</svg>`,
+ART={bus:sv('140 74',`<path d="M6 14q0-8 8-8h108q10 0 13 12l3 22v20H6z" fill="#1763b8"/><path d="M6 44h132v16H6z" fill="#0f4a8c"/><path d="M12 14h16v18H12zM32 14h16v18H32zM52 14h16v18H52zM72 14h16v18H72zM92 14h14v18H92zM112 14h12q5 0 7 8l2 14h-21z" fill="#d9f0fa"/><path d="M6 38h132v3H6z" fill="#ffc814"/><path d="M133 46h6v6h-6z" fill="#ffe9a0"/>${W(34)}${W(108)}`),
+truck:sv('140 74',`<path d="M4 6h88v50H4z" fill="#8d9aab"/><path d="M4 42h88v14H4z" fill="#66748a"/><path d="M26 6v36M48 6v36M70 6v36" stroke="#76849a" stroke-width="2"/><path d="M95 18h22q5 0 8 6l9 16q3 3 3 8v8H95z" fill="#c3ccd7"/><path d="M102 24h14q3 0 5 4l6 12h-25z" fill="#d9f0fa"/><path d="M4 56h134v5H4z" fill="#34363d"/>${W(26,62)}${W(50,62)}${W(114,62)}`),
+car:sv('140 74',`<path d="M8 46q0-10 12-12l18-3 16-15q5-4 12-4h26q8 0 13 6l13 14 12 3q6 2 6 9v14H8z" fill="#d1203b"/><path d="M48 31l12-12q3-2 7-2h9v14zM81 17h10q5 0 8 4l9 10H81z" fill="#d9f0fa"/><path d="M8 50h130v8H8z" fill="#9c132a"/>${W(38,58,12)}${W(108,58,12)}`),
+moto:sv('140 74',`<path d="M42 58l18-22h34l14 22" fill="none" stroke="#34363d" stroke-width="7"/><path d="M50 34h32q4 0 4 5l-4 10H58z" fill="#66748a"/><path d="M94 26l14 32M88 26h14" stroke="#34363d" stroke-width="5" fill="none"/><path d="M36 14h22v20H36z" fill="#e8c98f"/><path d="M36 22h22" stroke="#b08a45" stroke-width="3"/><path d="M64 34l4-18q6-4 11 0l3 9 12 3" fill="none" stroke="#1763b8" stroke-width="9" stroke-linecap="round"/><circle cx="76" cy="8" r="7" fill="#ffc814"/>${W(40,60,12)}${W(110,60,12)}`),
+boat:sv('140 74',`<path d="M4 40h132l-16 24q-3 4-9 4H28q-6 0-9-4z" fill="#b5552b"/><path d="M4 40h132l-4 7H8z" fill="#e08a57"/><path d="M34 14h44v26H34z" fill="#f7f4ec"/><path d="M40 20h13v11H40zM58 20h13v11H58z" fill="#7cc4e6"/><path d="M28 9h58v6H28z" fill="#1763b8"/><path d="M92 24q0-4 4-4h16q4 0 4 4v16H92z" fill="#7cc4e6"/><path d="M98 15h12v5H98z" fill="#1763b8"/>`),
+star:sv('140 74','<path d="M70 4l10 21 23 3-17 16 5 23-21-11-21 11 5-23-17-16 23-3z" fill="#ffc814" stroke="#17181c" stroke-width="3" stroke-linejoin="round"/><path d="M70 4l10 21 23 3-17 16 5 23-21-11z" fill="#e0a200"/>'),
+city:sv('200 90','<path d="M6 40h28v50H6z" fill="#6f8fa8"/><path d="M38 22h24v68H38z" fill="#55778f"/><path d="M68 90V14q14-18 22 0v76z" fill="#2f5570"/><path d="M86 34h18v4H86z" fill="#1d3b50"/><path d="M106 30h26v60h-26z" fill="#6f8fa8"/><path d="M138 90V26l8-6V6h4v14l8 6v64z" fill="#3f6680"/><path d="M164 48h30v42h-30z" fill="#55778f"/><path d="M12 48h4v5h-4zM22 48h4v5h-4zM12 60h4v5h-4zM22 60h4v5h-4zM44 32h4v5h-4zM52 32h4v5h-4zM44 46h4v5h-4zM52 58h4v5h-4zM112 40h4v5h-4zM121 40h4v5h-4zM112 56h4v5h-4zM170 56h4v5h-4zM182 56h4v5h-4zM170 70h4v5h-4z" fill="#ffe9a0"/>'),
+palm:sv('200 90','<path d="M0 78q60-12 200 0v12H0z" fill="#4c9a5a"/><path d="M8 74h84M50 20v56M50 22L14 74M50 22l-20 52M50 22l20 52M50 22l38 52" stroke="#34607a" stroke-width="3" fill="none"/><path d="M128 82q8-26 4-48M172 84q-4-20 2-38" stroke="#8a5a32" stroke-width="7" fill="none"/><g fill="#2f7d45"><path d="M132 34q-20-12-30 6 18-6 30-6zM132 34q-10-24-26-22 14 6 26 22zM132 34q6-24 24-20-14 6-24 20zM132 34q22-10 30 8-16-8-30-8z"/><path d="M174 46q-16-10-24 5 14-5 24-5zM174 46q-6-20-20-18 11 6 20 18zM174 46q6-20 20-15-12 5-20 15zM174 46q16-6 22 8-12-7-22-8z"/></g>'),
+school:sv('200 90','<path d="M20 44h160v46H20z" fill="#f2d28b"/><path d="M12 44l24-16h128l24 16z" fill="#b5432e"/><path d="M82 28h36v62H82z" fill="#f7e3b3"/><path d="M76 28l24-16 24 16z" fill="#8f2f1f"/><path d="M92 64h16v26H92z" fill="#7a4a24"/><path d="M34 54h14v16H34zM56 54h14v16H56zM130 54h14v16h-14zM152 54h14v16h-14z" fill="#7cc4e6"/><path d="M100 12V0h16v8h-14" fill="#d1203b" stroke="#d1203b"/>'),
+home:sv('200 90','<path d="M0 80q90-10 200 0v10H0z" fill="#4c9a5a"/><path d="M40 48h50v34H40z" fill="#f2d28b"/><path d="M30 50l35-24 35 24z" fill="#b5432e"/><path d="M58 60h14v22H58z" fill="#7a4a24"/><path d="M116 54h44v28h-44z" fill="#f7e3b3"/><path d="M108 56l30-20 30 20z" fill="#8f2f1f"/><path d="M126 62h11v10h-11zM142 62h10v20h-10z" fill="#7a4a24"/>')},
+nv=x=>x.toLocaleString('vi',{maximumFractionDigits:2});
+function scene(box,o,open=1){box.innerHTML=`<details class="de" ${open?'open':''}><summary>Đề bài</summary><p>${o.t}</p><div class="scene" role="img" aria-label="${o.al||'Hình minh họa đề bài'}"><div class="ends"><figure><figcaption>${o.l}</figcaption>${ART[o.la]||''}</figure><div class="dist">${o.d}</div><figure><figcaption>${o.r}</figcaption>${ART[o.ra]||''}</figure></div>${o.v.map(v=>`<div class="lane ${o.k||''} ${v.b?'bk':''} ${v.e?'':'ct'}"><em>${v.n}</em><div class="mv">${ART[v.a]}</div></div>`).join('')}</div><button class="g go">${o.g||'Xem hai xe chạy'}</button> <span class="gm" aria-live="polite"></span></details>`;
+ const mv=[...box.querySelectorAll('.mv')],m=box.querySelector('.gm'),mx=Math.max(...o.v.map(v=>(v.w||0)+v.s));let run=[];
+ box.querySelector('.go').onclick=()=>{run.forEach(a=>a.cancel());m.textContent='';const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  run=mv.map((e,i)=>{const v=o.v[i],L=(e.parentNode.clientWidth-e.clientWidth)*(v.e||1)*(v.b?-1:1),k=v.h?[{transform:'none'},{transform:`translateX(${L*.36}px)`,offset:.4},{transform:`translateX(${L*.36}px)`,offset:.47},{transform:`translateX(${L}px)`}]:[{transform:'none'},{transform:`translateX(${L}px)`}];
+   return e.animate(k,{duration:calm?1:4500*v.s/mx,delay:calm?0:4500*(v.w||0)/mx,fill:'both'})});
+  Promise.all(run.map(a=>a.finished)).then(()=>m.textContent=o.m).catch(()=>{})}}
+const CL=[[['Đã biết','Mỗi xe đi 60 km, xuất phát cùng lúc.'],['Chưa biết','Hai vận tốc, hai thời gian.'],['Chú ý','"Sớm hơn 30 phút" là phần chênh thời gian, đổi thành 1/2 giờ. Xe máy đi lâu hơn.']],
+[['Đã biết','Lượt đi và lượt về đều 48 km. Dòng nước 4 km/h.'],['Chưa biết','Vận tốc xuôi, vận tốc ngược, thời gian đi, thời gian về.'],['Chú ý','Xuôi dòng: vận tốc ca nô cộng 4. Ngược dòng: vận tốc ca nô trừ 4. Nên hai vận tốc hơn kém nhau 8 km/h, không phải 4. Số 5 giờ là tổng hai thời gian.']],
+[['Đã biết','Hai xe đi cùng một thời gian là 2 giờ. Lần này đại lượng đầy đủ là thời gian.'],['Chưa biết','Hai vận tốc, hai quãng đường.'],['Chú ý','Hai xe đi ngược chiều nên khi gặp nhau, tổng hai quãng đường bằng 210 km. Mỗi xe không đi hết 210 km.']],
+[['Đã biết','Quãng đường 120 km, đi 1 giờ đầu với vận tốc dự định, dừng 10 phút.'],['Chưa biết','Vận tốc dự định, độ dài đoạn còn lại.'],['Chú ý','Sau 1 giờ xe đi được x km nên còn 120 − x km. "Đúng hẹn" nghĩa là tổng thời gian thực tế, kể cả lúc dừng, bằng thời gian dự định.']],
+[['Đã biết','Mỗi lớp gấp 600 ngôi sao.'],['Chưa biết','Số ngôi sao mỗi giờ của từng lớp (năng suất), thời gian của từng lớp.'],['Chú ý','Tổng số sao = số sao mỗi giờ nhân số giờ. Lớp 9A gấp nhanh hơn nên mất ít giờ hơn.']]];
+const two=(p,a,b)=>({br:`${nv(p.S)} km, hơn ${nv(p.d)} km/h, sớm ${nv(p.m)} phút`,t:a?`Một xe khách và một xe tải khởi hành đồng thời từ Thành phố Hồ Chí Minh đi Tiền Giang. Xe khách có vận tốc lớn hơn vận tốc xe tải là ${p.d} km/h, do đó đến Tiền Giang trước xe tải ${p.m} phút. Tính vận tốc của mỗi xe, biết khoảng cách giữa hai nơi là ${p.S} km.`:`Hai xe khởi hành cùng lúc, cùng đi quãng đường ${nv(p.S)} km. Xe 1 có vận tốc lớn hơn xe 2 là ${nv(p.d)} km/h nên đến nơi sớm hơn ${nv(p.m)} phút. Tính vận tốc của mỗi xe.`,
+ l:a?'TP. Hồ Chí Minh':'Nơi xuất phát',r:a?'Tiền Giang':'Nơi đến',la:'city',ra:a?'palm':'home',d:nv(p.S)+' km',v:[{a:'bus',n:(a?'Xe khách':'Xe 1')+`<br>nhanh hơn ${nv(p.d)} km/h`,s:p.t1},{a:'truck',n:a?'Xe tải':'Xe 2',s:p.t2}],
+ f:[`Quãng đường mỗi xe <b>${nv(p.S)} km</b>`,`Hơn kém vận tốc <b>${nv(p.d)} km/h</b>`,`Đến trước <b>${nv(p.m)} phút</b> = ${F(nv(p.m),60)} giờ`],q:'Hỏi: vận tốc mỗi xe?',m:`${a?'Xe khách':'Xe 1'} đến trước. ${nv(p.m)} phút sau ${a?'xe tải':'xe 2'} mới tới nơi.`});
+[[1.25,5/3],[2,2.4],[1.5,2]].forEach(([a,b],i)=>{PB[i].t1=a;PB[i].t2=b});
+
+// Bat dau: doc de tung cau
+const RD=[['khởi hành đồng thời từ Thành phố Hồ Chí Minh đi Tiền Giang','--p','Hai xe xuất phát cùng một lúc, đi cùng một đường. Xe đến trước đi hết ít thời gian hơn.','Hai vận tốc và hai thời gian đều chưa biết, nên có 4 ga.',[]],
+['Xe khách có vận tốc lớn hơn vận tốc xe tải là 20 km/h','--p','Đề không cho vận tốc xe nào, chỉ cho phần hơn kém.',M(`${N.v1} − ${N.v2} = 20`)+'. Đây là đường ①, nối hai ga vận tốc.',[1]],
+['đến Tiền Giang trước xe tải 25 phút','--p','Xe khách đi ít hơn 25 phút, nên thời gian xe tải trừ thời gian xe khách bằng 25 phút. Đổi: 25 phút = '+F(25,60)+' giờ = '+F(5,12)+' giờ.',M(`${N.t2} − ${N.t1} = ${F(5,12)}`)+'. Đây là đường ④, nối hai ga thời gian.',[1,4]],
+['khoảng cách giữa hai nơi là 100 km','--p','Cả hai xe đều đi đúng 100 km. Quãng đường bằng vận tốc nhân thời gian, nên mỗi xe cho một mối liên hệ.',M(`${N.v1} · ${N.t1} = 100`)+' là đường ②, '+M(`${N.v2} · ${N.t2} = 100`)+' là đường ③.',[1,2,3,4]],
+['Tính vận tốc của mỗi xe','--p','Đề hỏi hai ga ở hàng trên, tính bằng km/h.','Sơ đồ đã đủ 4 ga và 4 đường.',[1,2,3,4]]];let c0=0;
+function p0(){const q=RD[c0],b=i=>`<span role="button" tabindex="0" data-i="${i}" style="--c:var(${RD[i][1]})" aria-pressed="${i==c0}">${RD[i][0]}</span>`,rr=rel(PB[0]),s={};
+ for(const r in rr)if(!q[4].includes(+r)){rr[r].c='todo';rr[r].h='chưa đọc'}
+ K.forEach(k=>s[k]={...st0[k],c:c0==4&&k[0]=='v'?'x':''});
+ $('rd').innerHTML=`<p class="read">Một xe khách và một xe tải ${b(0)}. ${b(1)}, do đó ${b(2)}. ${b(4)}, biết ${b(3)}.</p><div class="duo"><div><h3>Câu ${c0+1}/5</h3><ul class="kv" aria-live="polite"><li><b>Ý nghĩa</b>${q[2]}</li><li><b>Trên sơ đồ</b>${q[3]}</li></ul></div>${map(s,rr,c0==4?'Hai ga cần tìm':'Mỗi xe đi 100 km')}</div><div class="tray"><div class="row"><button class="g" id="ra" ${c0?'':'disabled'}>Câu trước</button>${c0<4?'<button class="b" id="rb">Câu tiếp theo</button>':'<a class="b" href="#p1">Sang mục 1</a>'}</div></div>`;if(c0==4&&!S.p0){S.p0=1;save()}
+ $('rd').querySelectorAll('[data-i]').forEach(x=>{x.onclick=()=>{c0=+x.dataset.i;p0()};x.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();x.click();$('rd').querySelector(`[data-i="${c0}"]`).focus()}}});$('ra').onclick=()=>{c0--;p0()};if($('rb'))$('rb').onclick=()=>{c0++;p0()}}
+$('jb').innerHTML=[['Vẽ bản đồ','Kéo thanh vận tốc đến khi hai xe chênh 25 phút. Sau đó chạm một thẻ, rồi chạm con đường phù hợp.'],['Tìm lối ra','Chạm một ga để đặt x. Đi 3 đường để tới 3 ga còn lại. Đường thứ tư cho phương trình.'],['Bác sĩ lời giải','Tìm bước sai đầu tiên trong 6 lời giải, rồi chọn cách sửa.'],['Hai ẩn','Chạm hai ga để đặt x và y, rồi đi 2 đường. Hai đường còn lại cho hệ phương trình.'],['Chinh phục','Chọn ít nhất một bài. Đặt thẻ lên sơ đồ, giải ra giấy rồi nhập đáp số.'],['28 cách giải','Đối chiếu bài em viết với lời giải. Mở sau khi làm xong mục 2 và 4.']].map(([a,b],i)=>`<li><a href="#p${i+1}" aria-label="Mở mục ${i+1}">${i+1}</a><p><b>${a}</b><br>${b}</p></li>`).join('');
+
+// Phieu 1
+function p1(){const v=S.v,w=v-20,a=6000/v,b=6000/w,g=b-a,f=x=>x.toLocaleString('vi',{maximumFractionDigits:1});
+ $('sl').value=v;$('sv').textContent=v+' km/h';$('n1').textContent=`Xe khách ${v} km/h`;$('n2').textContent=`Xe tải ${w} km/h`;
+ $('b1').style.width=a/2+'%';$('b2').style.width=b/2+'%';$('b1').textContent=f(a)+' phút';$('b2').textContent=f(b)+' phút';
+ $('gp').style.left=a/2+'%';$('gp').style.width=g/2+'%';$('gv').textContent=`Chênh ${f(g)} phút`;
+ Math.abs(g-25)<.01?say($('gs'),'Hai xe chênh đúng 25 phút. Nếu đáp số không phải số tròn thì rất khó thử trúng. Khi đó, thay số thử bằng x và làm lại các phép tính trên để có phương trình.','ok'):say($('gs'),g>25?'Chênh nhiều hơn 25 phút. Xe khách phải đi nhanh hơn hay chậm hơn?':'Chênh ít hơn 25 phút. Cần tăng hay giảm vận tốc?')}
+$('sl').oninput=e=>{S.v=+e.target.value;p1();save()};for(const[i,d]of[['sm',-10],['sp',10]])$(i).onclick=()=>{S.v=Math.min(140,Math.max(50,S.v+d));p1();save()};
+const st0={v1:{l:'Vận tốc xe khách',h:M(N.v1)},v2:{l:'Vận tốc xe tải',h:M(N.v2)},t1:{l:'Thời gian xe khách',h:M(N.t1)},t2:{l:'Thời gian xe tải',h:M(N.t2)}},
+ rs=(a,b,c,d)=>({1:{h:a},2:{h:b},3:{h:c},4:{h:d}});
+const p1t=()=>chips($('t1'),s=>map(st0,rs(s(0),s(1),s(2),s(3)),'Mỗi xe đi 100 km'),[`${N.v1} − ${N.v2} = 20`,`${N.v1} · ${N.t1} = 100`,`${N.v2} · ${N.t2} = 100`,`${N.t2} − ${N.t1} = ${F(5,12)}`,`${N.t1} − ${N.t2} = ${F(5,12)}`,`${N.t2} − ${N.t1} = 25`],4,'Sơ đồ đã đủ 4 mối liên hệ.',S.p1,()=>{S.p1=1;save()});
+
+// may tim loi ra: 1 an hoac 2 an
+const P=e=>e.s?`(${e.h})`:e.h;
+function step(p,a,b,e){if(a=='v1'&&b=='v2')return{h:`${e.h} − ${p.d}`,s:1};if(a=='v2'&&b=='v1')return{h:`${e.h} + ${p.d}`,s:1};
+ if(a=='t1'&&b=='t2')return{h:`${e.h} + ${p.T}`,s:1};if(a=='t2'&&b=='t1')return{h:`${e.h} − ${p.T}`,s:1};return{h:F(p.S,e.h)}}
+function wrong(p,a,b,e){if(a[0]!=b[0])return[[F(e.h,p.S),'Quãng đường chia cho vận tốc ra thời gian, chia cho thời gian ra vận tốc. '],[`${p.S} · ${P(e)}`,'Từ s = v · t, muốn tìm một thừa số thì chia, không nhân.']];
+ if(a[0]=='v'){const up=b=='v1';return[[`${e.h} ${up?'−':'+'} ${p.d}`,`Xe 1 nhanh hơn xe 2 là ${p.d} km/h. Ga em tới là xe ${up?'nhanh':'chậm'} hơn.`],[`${p.d} − ${P(e)}`,'Cộng hoặc trừ phần hơn kém vào vận tốc đã biết.']]}
+ const up=b=='t2';return[[`${e.h} ${up?'−':'+'} ${p.T}`,`Xe 2 đi chậm hơn nên mất nhiều thời gian hơn. Ga em tới là xe ${up?2:1}.`],[`${e.h} ${up?'+':'−'} ${p.m}`,`Thời gian đang tính bằng giờ, ${p.m} phút phải đổi ra giờ.`]]}
+const eqn=(p,r,e)=>r==1?`${e.v1.h} − ${P(e.v2)} = ${p.d}`:r==2?`${P(e.v1)} · ${P(e.t1)} = ${p.S}`:r==3?`${P(e.v2)} · ${P(e.t2)} = ${p.S}`:`${e.t2.h} − ${P(e.t1)} = ${p.T}`;
+const rel=p=>rs(M(`${N.v1} − ${N.v2} = ${p.d}`),M(`${N.v1} · ${N.t1} = ${p.S}`),M(`${N.v2} · ${N.t2} = ${p.S}`),M(`${N.t2} − ${N.t1} = ${p.T}`));
+const cond=(p,k,x)=>k=='v1'?`${x} > ${p.d}`:k=='t2'?`${x} > ${p.T}`:`${x} > 0`;
+const WAYS=[];
+for(const k of K)for(const r of [4,1,2,3])WAYS.push({un:[k],l:[r],id:k+':'+r});
+for(const un of [['v1','v2'],['v1','t1'],['v2','t2'],['t1','t2']])for(const l of [[1,2],[1,3],[1,4],[2,3],[2,4],[3,4]])if(l.some(r=>R[r].every(k=>un.includes(k))))WAYS.push({un,l,id:[...un].sort().join('+')+':'+l.join('')});
+WAYS.forEach((w,i)=>w.n=i+1);
+const wayE=(w,y)=>{const e={},via={};w.un.forEach((k,i)=>e[k]=i?y||{h:Y}:{h:X});for(let g=1;g;){g=0;for(const r of [1,2,3,4])if(!w.l.includes(r)){const[a,b]=R[r];if(e[a]&&!e[b]){e[b]=step(PB[0],a,b,e[a]);via[b]=r;g=1}else if(e[b]&&!e[a]){e[a]=step(PB[0],b,a,e[b]);via[a]=r;g=1}}}return Object.assign(e,{via})},
+sysH=(w,e)=>w.l.length>1?`<span class="m sys">${w.l.map(r=>`<span>${eqn(PB[0],r,e)}</span>`).join('')}</span>`:M(eqn(PB[0],w.l[0],e));
+function engine(box,two){let gop=0,e,used,un,msg,ask,fresh,hist;const p=()=>two?PB[0]:PB[S.pb];
+ const reset=t=>{e={};used=[];un=[];ask=null;fresh=null;hist=[];msg=[t||(two?'Chạm ga thứ nhất để đặt x.':'Chạm một ga để đặt x.'),'']};
+  const xe=h=>two||S.pb==0?h.replace(/xe 1/g,'xe khách').replace(/xe 2/g,'xe tải').replace(/Xe 1/g,'Xe khách').replace(/Xe 2/g,'Xe tải'):h;
+ const left=()=>[1,2,3,4].filter(r=>!used.includes(r)),full=()=>Object.keys(e).length==4;
+ function arrive(r,a,b){hist.push(b);e[b]=step(p(),a,b,e[a]);used.push(r);fresh=b;ask=null;
+  if(!full()){msg=[`Đã tới ga ${LB[b].toLowerCase()} bằng đường ${C[r]}. Chạm đường tiếp theo.`,'ok'];return}
+  const id=[...un].sort().join('+')+':'+left().join('');
+  if(two){(S.c4[un.length&&id]=1)}else{(S.c2[S.pb]??={})[id]=left().map(r=>eqn(p(),r,e)).join('')}save();
+  const easy=!two&&(un[0][0]=='v'?left()[0]==4:left()[0]==1);
+  msg=[two?`Hai đường chưa đi là ${left().map(r=>C[r]).join(' và ')}. Hai đường này cho hệ phương trình.`:easy?'Phương trình này gọn vì chỉ có hai phân thức đơn giản.':'Đã có phương trình. Biểu thức này dài, thử chừa đường khác để có phương trình gọn hơn.','ok']}
+ function road(r){const[a,b]=R[r],ka=e[a],kb=e[b];if(!un.length||(two&&un.length<2)){msg=['Chạm một ga để đặt ẩn trước.',''];return}
+  if(used.includes(r)){msg=[`Đường ${C[r]} đã dùng. Nếu dùng lại, em được một đẳng thức luôn đúng và không tìm được ẩn.`,'no'];return}
+  if(ka&&kb){msg=[full()?`Đường ${C[r]} chưa đi, nên nó cho phương trình.`:`Đường ${C[r]} nối hai ga đã có biểu thức. Chừa đường này để lập phương trình.`,''];return}
+  if(!ka&&!kb){msg=['Chọn đường nối với một ga đã có biểu thức.','no'];return}
+  const[f,t]=ka?[a,b]:[b,a];if(!S.qz&&!two)return arrive(r,f,t);const c=step(p(),f,t,e[f]);
+  ask={r,f,t,o:shuf([[c.h,0],...wrong(p(),f,t,e[f])])};msg=[`Đi đường ${C[r]} tới ga ${LB[t].toLowerCase()}. Chọn biểu thức.`,'']}
+ function draw(){gop=box.querySelector('.ac')?.open;const rr=rel(p()),done=full(),L=left();
+  for(const r in rr)rr[r].c=used.includes(+r)?'':done?'left':'todo';
+  const s={};K.forEach(k=>s[k]={l:LB[k],h:e[k]?M(`${N[k]} = ${e[k].h}`):M(N[k]),c:un.includes(k)?'x':e[k]?(fresh==k?'new':''):'q'});
+  const res=done?`<div class="eq">${two?`<span class="m" style="display:inline-block;border-left:3px solid;border-radius:14px;padding-left:12px;text-align:left">${L.map(r=>`<span style="display:block;margin:6px 0">${eqn(p(),r,e)}</span>`).join('')}</span>`:M(eqn(p(),L[0],e))}<small>Điều kiện: ${un.map((k,i)=>M(cond(p(),k,i?Y:X))).join(', ')}</small></div>`:'';
+  box.innerHTML=xe(map(s,rr,'')+`<div class="tray">`+(ask?`<div class="row">${ask.o.map((o,i)=>`<button class="chip" data-o="${i}">${M(o[0])}</button>`).join('')}</div>`:'')+`<p class="say ${msg[1]}" aria-live="polite">${msg[0]}</p></div>${res}<div class="row"><button class="b" data-n>${done?'Làm cách khác':'Làm lại'}</button><button class="g" data-u ${hist.length?'':'disabled'}>Lùi một bước</button></div>`+grid());
+  box.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{const k=b.dataset.s;if(un.length<(two?2:1)&&!e[k]){e[k]={h:un.length?Y:X};un.push(k);fresh=k;const opp=two&&un.length==2&&!Object.values(R).some(q=>q.includes(un[0])&&q.includes(un[1]));
+    msg=[two&&un.length<2?'Chọn ga thứ hai để đặt y.':`Điều kiện: ${un.map((q,i)=>M(cond(p(),q,i?Y:X))).join(', ')}. ${opp?'Hai ga chéo nhau nằm ngoài 28 cách. ':''}Chạm một đường để đi tiếp.`,'']}else msg=['Chạm một đường để đi tiếp.',''];draw();keep(box)});
+  box.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{road(+b.dataset.r);draw();keep(box)});
+  box.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{const o=ask.o[b.dataset.o];if(o[1])msg=[o[1],'no'];else arrive(ask.r,ask.f,ask.t);draw()});
+  box.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{msg=[M(S.c2[S.pb][b.dataset.g]),''];draw()});
+  box.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{const w=WAYS[b.dataset.w-1];msg=[`Cách ${w.n}: `+sysH(w,wayE(w)),''];draw()});
+  box.querySelector('[data-n]').onclick=()=>{reset();draw()};
+  box.querySelector('[data-u]').onclick=()=>{delete e[hist.pop()];used.pop();ask=null;msg=['Đã lùi một bước.',''];draw()}}
+ function grid(){if(!two){const c=S.c2[S.pb]||{};return `<details class="ac" ${gop?'open':''}><summary>Đã tìm ${Object.keys(c).length}/16 cách</summary><table><tr><th>Đặt x ở</th>${[1,2,3,4].map(r=>`<th>Chừa ${C[r]}</th>`).join('')}</tr>${K.map(k=>`<tr><th>${M(N[k])}</th>${[1,2,3,4].map(r=>c[k+':'+r]?`<td class="y"><button data-g="${k}:${r}" aria-label="Xem phương trình">✓</button></td>`:'<td></td>').join('')}</tr>`).join('')}</table></details>`}
+  const pc=(un,q)=>{const k=[...un].sort().join('+')+':';return Object.keys(S.c4).filter(i=>i.startsWith(k)).length},a=WAYS.slice(16).filter(w=>S.c4[w.id]).length,b=pc(['v1','t2'])+pc(['v2','t1']);
+  return `<details class="ac" ${gop?'open':''}><summary>Đã tìm ${a}/12 cách lập hệ</summary><table><tr><th>x, y là</th><th colspan="3">Hai đường chừa lại</th></tr>${[0,1,2,3].map(i=>{const w=WAYS.slice(16+i*3,19+i*3);return `<tr><th>${w[0].un.map(k=>M(N[k])).join(', ')}</th>${w.map(q=>S.c4[q.id]?`<td class="y"><button data-w="${q.n}" aria-label="Xem hệ phương trình">✓ ${q.l.map(r=>C[r]).join('')}</button></td>`:`<td>${q.l.map(r=>C[r]).join('')}</td>`).join('')}</tr>`}).join('')}</table><p>Nếu đặt hai ẩn ở hai ga chéo nhau thì có thêm 8 cách ngoài bảng này. Em đã tìm được ${b}.</p></details>`}
+ reset();draw();return()=>{reset();draw()}}
+
+// Phieu 3
+const e1=`${F(100,X+' − 20')} − ${F(100,X)} = ${F(5,12)}`,ex=`${N.v2} = ${X} − 20<br>${N.t1} = ${F(100,X)}, ${N.t2} = ${F(100,X+' − 20')}`,A=`Gọi vận tốc xe khách là ${M(X)} km/h, ${M(X+' > 20')}`,
+CA=[{n:['Gọi vận tốc xe khách là '+M(X)+' km/h, '+M(X+' > 0'),M(ex),M(e1),'x = 80 (nhận), x = −60 (loại)'],b:0,o:['Điều kiện phải là x > 20, vì vận tốc xe tải x − 20 phải dương','Điều kiện phải là x > 100','Không cần điều kiện của x']},
+{n:[A,M(`${N.v2} = ${X} + 20<br>${N.t1} = ${F(100,X)}, ${N.t2} = ${F(100,X+' + 20')}`),M(`${F(100,X+' + 20')} − ${F(100,X)} = ${F(5,12)}`),'Phương trình vô nghiệm, em dừng lại'],b:1,o:['Xe tải chậm hơn nên vận tốc là x − 20','Xe tải có vận tốc 20x','Xe tải có vận tốc 20 − x']},
+{n:[A,M(ex),M(`${F(100,X+' − 20')} − ${F(100,X)} = 25`),'x ≈ 23,4, xe tải chỉ đi 3,4 km/h?'],b:2,o:['Vế trái tính bằng giờ nên 25 phút phải đổi thành 5/12 giờ','Đổi 25 phút thành 0,25 giờ','Đổi 100 km ra mét']},
+{n:[A,M(ex),M(`${F(100,X)} − ${F(100,X+' − 20')} = ${F(5,12)}`),'Phương trình vô nghiệm, em dừng lại'],b:2,o:['Xe tải đi lâu hơn, nên phải lấy thời gian xe tải trừ thời gian xe khách','Phải cộng hai thời gian','Phải đổi 5/12 thành 25']},
+{n:[A,M(ex),M(`${N.v1} · ${N.t1}  = 100 nên<br>${X} · ${F(100,X)} = 100`),'100 = 100, không tìm được x'],b:2,o:['Đường ② đã dùng để viết t₁. Phải dùng mối liên hệ chưa dùng: t₂ − t₁ = 5/12','Phải nhân thêm 20','Phải đặt ẩn khác, bài này không giải được']},
+{n:[A,M(ex),M(e1),'x = 80 hoặc x = −60. Vận tốc xe khách là 80 km/h hoặc −60 km/h'],b:3,o:['Đối chiếu x > 20: loại −60, nhận 80. Xe tải 60 km/h','Giữ cả hai nghiệm','Lấy trung bình hai nghiệm']}],
+TR=['Chọn ẩn, điều kiện','Biểu diễn','Lập phương trình','Giải, kết luận'];let c3=0;
+function p3(st={}){const c=CA[c3],dn=S.c3.includes(c3)||st.d;$('cs').innerHTML=CA.map((_,i)=>`<button class="g ${S.c3.includes(i)?'done':''}" aria-pressed="${i==c3}" data-i="${i}">Ca ${i+1}</button>`).join('');
+ st.o??=shuf(c.o.map((t,i)=>[t,i]));const found=dn||st.f;
+ $('e3').innerHTML=`<div class="flow">${c.n.map((h,i)=>`<button data-k="${i}" class="${found?(i==c.b?'bad':i<c.b?'fine':''):''}"><small>${TR[i]}</small><span>${h}</span></button>`).join('')}</div><div class="tray"><p class="say ${st.m?.[1]||(dn?'ok':'')}" aria-live="polite">${st.m?.[0]||(dn?''+c.o[0]+'.':'Bước nào sai đầu tiên?')}</p>${found&&!dn?`<div class="opt">${st.o.map(([t,i])=>`<button class="g" data-o="${i}">${t}</button>`).join('')}</div>`:''}${dn&&c3<5?'<button class="b" id="nx">Ca tiếp theo</button>':''}</div>`;
+ $('cs').querySelectorAll('button').forEach(b=>b.onclick=()=>{c3=+b.dataset.i;p3()});
+ $('e3').querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{if(found)return;+b.dataset.k==c.b?(p3({...st,f:1,m:['Bước này sai. Sửa thế nào?','ok']}),keep($('e3'),`[data-k="${c.b}"]`)):p3({...st,m:[+b.dataset.k<c.b?'Bước này đúng. Xem bước sau.':'Lỗi nằm ở một bước trước đó.','no']})});
+ $('e3').querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{if(b.dataset.o=='0'){S.c3.includes(c3)||S.c3.push(c3);save();p3({d:1})}else p3({...st,m:['Cách sửa này chưa đúng. Đọc lại đề rồi chọn lại.','no']})});
+ if($('nx'))$('nx').onclick=()=>{c3++;p3()}}
+
+// 28 cach
+const FN={v1:'vận tốc xe khách (km/h)',v2:'vận tốc xe tải (km/h)',t1:'thời gian xe khách đi hết quãng đường (giờ)',t2:'thời gian xe tải đi hết quãng đường (giờ)'},
+WH={1:'xe khách nhanh hơn xe tải 20 km/h',2:'xe khách đi 100 km',3:'xe tải đi 100 km',4:'xe khách đến trước xe tải 25 phút, tức '+F(5,12)+' giờ'},
+QD={v1:[`${X}<sup>2</sup> − 20${X} − 4800 = 0`,'80','−60'],v2:[`${X}<sup>2</sup> + 20${X} − 4800 = 0`,'60','−80'],t1:[`12${X}<sup>2</sup> + 5${X} − 25 = 0`,F(5,4),'−'+F(5,3)],t2:[`12${X}<sup>2</sup> − 5${X} − 25 = 0`,F(5,3),'−'+F(5,4)]},
+YV={v1:{v2:['60',{h:X+' − 20',s:1},1],t1:[F(5,4),{h:F(100,X)},2]},v2:{t2:[F(5,3),{h:F(100,X)},3]},t1:{t2:[F(5,3),{h:`${X} + ${F(5,12)}`,s:1},4]}};let c6=1;
+function p6(sc){const w=WAYS[c6-1],e=wayE(w),k=w.un[0],k2=w.un[1],q=QD[k],p=PB[0],got=x=>x.un.length>1?S.c4[x.id]:(S.c2[0]||{})[x.id];
+ const row=i=>{const g=WAYS.filter(x=>x.un.join()==WAYS[i].un.join());return `<div class="wr"><span>${g[0].un.map((u,j)=>M(N[u]+' = '+(j?Y:X))).join('<br>')}</span>${g.map(x=>`<button data-w="${x.n}" class="${got(x)?'got':''}" aria-pressed="${x.n==c6}">${x.n}</button>`).join('')}</div>`};
+ $('wp').innerHTML=`<div class="seg"><button data-w="1" aria-pressed="${c6<17}">16 lập phương trình</button><button data-w="17" aria-pressed="${c6>16}">12 lập hệ</button></div>${(c6<17?[0,4,8,12]:[16,19,22,25]).map(row).join('')}`;
+ const rr=rel(p),s={};for(const r in rr)rr[r].c=w.l.includes(+r)?'left':'';K.forEach(u=>s[u]={l:LB[u].replace('xe 1','xe khách').replace('xe 2','xe tải'),h:M(`${N[u]} = ${e[u].h}`),c:w.un.includes(u)?'x':''});
+ const st=[['Đặt ẩn',`Gọi ${M(X)} là ${FN[k]}${k2?`, ${M(Y)} là ${FN[k2]}`:''}. Điều kiện: ${w.un.map((u,i)=>M(cond(p,u,i?Y:X))).join(', ')}.`],
+ ['Biểu diễn các đại lượng còn lại',K.filter(u=>!w.un.includes(u)).map(u=>`${s[u].l}: ${M(e[u].h)} ${u[0]=='v'?'(km/h)':'(giờ)'}, đi đường ${C[e.via[u]]}`).join('<br>')],
+ [k2?'Lập hệ phương trình':'Lập phương trình',`Còn đường ${w.l.map(r=>C[r]).join(' và ')} chưa đi: ${w.l.map(r=>WH[r]).join('; ')}. Ta có:<div class="eq">${sysH(w,e)}</div>`]];
+ if(k2){const[yv,ye,by]=YV[k][k2],o=w.l.find(r=>r!=by);st.push(['Giải bằng phương pháp thế',`Từ phương trình của đường ${C[by]} suy ra ${M(`${Y} = ${ye.h}`)}. Thế vào phương trình còn lại:<div class="scroll">${M(eqn(p,o,wayE(w,ye)))}</div>Biến đổi thu gọn: ${M(q[0])}`])}
+ else st.push(['Giải phương trình',`Quy đồng, khử mẫu và thu gọn: ${M(q[0])}`]);
+ st.push(['Đối chiếu điều kiện',`${M(`${X} = ${q[1]}`)} (nhận), ${M(`${X} = ${q[2]}`)} (loại)${k2?`. Suy ra ${M(`${Y} = ${YV[k][k2][0]}`)} (thỏa mãn)`:''}.`]);
+ const v=k[0]=='v'?'':k=='t1'?`Vận tốc xe khách là ${M(`100 : ${F(5,4)} = 80`)} (km/h), xe tải là ${M('80 − 20 = 60')} (km/h). `:`Vận tốc xe tải là ${M(`100 : ${F(5,3)} = 60`)} (km/h), xe khách là ${M('60 + 20 = 80')} (km/h). `;
+ st.push(['Trả lời',v+'Vậy vận tốc xe khách là 80 km/h, vận tốc xe tải là 60 km/h.']);
+ $('wd').innerHTML=`<h3 id="wt">Cách ${w.n}. ${k2?'Lập hệ phương trình':'Lập phương trình'}, chừa đường ${w.l.map(r=>C[r]).join(' và ')}</h3>${map(s,rr)}<ol class="sol">${st.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ol><div class="tray"><div class="row"><button class="g" id="wb" ${c6==1?'disabled':''}>Cách trước</button><button class="b" id="wn" ${c6==28?'disabled':''}>Cách tiếp theo</button></div></div>`;
+ $('ws').innerHTML=`<table class="sum"><tr><th>Cách</th><th>Đặt ẩn</th><th>Phương trình hoặc hệ phương trình</th></tr>${WAYS.map(x=>`<tr><td><button data-w="${x.n}" aria-label="Xem cách ${x.n}">${x.n}</button></td><td>${x.un.map((u,i)=>M(N[u]+' = '+(i?Y:X))).join('<br>')}</td><td>${sysH(x,wayE(x))}</td></tr>`).join('')}</table>`;
+ const to=n=>{c6=n;p6(1)};document.querySelectorAll('#wp [data-w],#ws [data-w]').forEach(b=>b.onclick=()=>to(+b.dataset.w));$('wb').onclick=()=>to(c6-1);$('wn').onclick=()=>to(c6+1);if(sc)$('wt').scrollIntoView({block:'start'})}
+
+// Phieu 5
+const L4=(a,b,c,d)=>{const o={};[a,b,c,d].forEach((l,i)=>o[K[i]]={l,h:'?'});return o},
+Q=[{n:'Chuyến xe sách',t:'Ô tô và xe máy cùng chở sách tới điểm trường cách 60 km, khởi hành cùng lúc. Ô tô nhanh hơn 20 km/h nên đến sớm hơn 30 phút. Tính vận tốc mỗi xe.',s:L4('Vận tốc ô tô','Vận tốc xe máy','Thời gian ô tô','Thời gian xe máy'),z:N,r:[`${N.v1} − ${N.v2} = 20`,`${N.v1} · ${N.t1} = 60`,`${N.v2} · ${N.t2} = 60`,`${N.t2} − ${N.t1} = ${F(1,2)}`,`${N.t2} − ${N.t1} = 30`],a:[['Ô tô (km/h)',60],['Xe máy (km/h)',40]]},
+{n:'Nước ngọt về vùng hạn mặn',t:'Ca nô chở nước ngọt xuôi dòng 48 km rồi quay về bến cũ. Thời gian chạy cả đi và về là 5 giờ, dòng nước chảy 4 km/h. Tính vận tốc ca nô khi nước yên lặng.',s:L4('Vận tốc xuôi dòng','Vận tốc ngược dòng','Thời gian xuôi','Thời gian ngược'),z:N,r:[`${N.v1} − ${N.v2} = 8`,`${N.v1} · ${N.t1} = 48`,`${N.v2} · ${N.t2} = 48`,`${N.t1} + ${N.t2} = 5`,`${N.v1} − ${N.v2} = 4`],a:[['Ca nô khi nước yên lặng (km/h)',20]],h:'Vận tốc xuôi là x + 4, vận tốc ngược là x − 4.'},
+{n:'Gặp nhau',t:'Hai nhóm tình nguyện khởi hành cùng lúc từ hai nơi cách nhau 210 km, đi ngược chiều, gặp nhau sau 2 giờ. Xe 1 nhanh hơn xe 2 là 5 km/h. Tính vận tốc mỗi xe. Đại lượng đã biết ở cả hai xe lần này là thời gian.',s:L4('Vận tốc xe 1','Vận tốc xe 2','Quãng đường xe 1','Quãng đường xe 2'),z:{...N,t1:'<i>s</i><sub>1</sub>',t2:'<i>s</i><sub>2</sub>'},r:[`${N.v1} − ${N.v2} = 5`,`<i>s</i><sub>1</sub> = 2${N.v1}`,`<i>s</i><sub>2</sub> = 2${N.v2}`,'<i>s</i><sub>1</sub> + <i>s</i><sub>2</sub> = 210','<i>s</i><sub>1</sub> = <i>s</i><sub>2</sub>'],a:[['Xe 1 (km/h)',55],['Xe 2 (km/h)',50]]},
+{n:'Đến đúng hẹn',t:'Xe chở thuốc dự định đi 120 km với vận tốc không đổi x km/h. Đi được 1 giờ, xe dừng 10 phút vì mưa lớn. Để đến đúng hẹn, trên đoạn còn lại xe tăng thêm 6 km/h. Tính vận tốc dự định.',tl:1,r:['1',F(1,6),F('120 − '+X,X+' + 6'),F(120,X+' + 6'),'10'],a:[['Vận tốc dự định (km/h)',48]],h:'Hai thanh thời gian dài bằng nhau: 120/x = 1 + 1/6 + (120 − x)/(x + 6).'},
+{n:'Sao giấy gây quỹ',t:'Hai lớp cùng gấp 600 ngôi sao giấy. Mỗi giờ lớp 9A gấp nhiều hơn lớp 9B 20 ngôi sao nên xong sớm hơn 1 giờ. Mỗi giờ mỗi lớp gấp được bao nhiêu?',s:L4('Năng suất 9A','Năng suất 9B','Thời gian 9A','Thời gian 9B'),z:{...N,v1:'<i>n</i><sub>1</sub>',v2:'<i>n</i><sub>2</sub>'},r:['<i>n</i><sub>1</sub> − <i>n</i><sub>2</sub> = 20',`<i>n</i><sub>1</sub> · ${N.t1} = 600`,`<i>n</i><sub>2</sub> · ${N.t2} = 600`,`${N.t2} − ${N.t1} = 1`,`${N.t1} − ${N.t2} = 1`],a:[['Lớp 9A (ngôi sao mỗi giờ)',120],['Lớp 9B (ngôi sao mỗi giờ)',100]],h:'Sơ đồ giống bài hai xe, năng suất thay cho vận tốc.'},
+{n:'Em ra đề',t:'Chọn ba số để tạo đề mới, rồi viết đề về một việc tốt ở quê em.',me:1}];let c5=0;
+Object.assign(Q[0],{sc:{l:'Nơi xuất phát',r:'Điểm trường',la:'city',ra:'school',d:'60 km',v:[{a:'car',n:'Ô tô<br>nhanh hơn 20 km/h',s:1},{a:'moto',n:'Xe máy',s:1.5}],f:['Quãng đường mỗi xe <b>60 km</b>','Hơn kém vận tốc <b>20 km/h</b>','Đến sớm hơn <b>30 phút</b>'],q:'Hỏi: vận tốc mỗi xe?',m:'Ô tô tới trước, 30 phút sau xe máy mới tới.'}});
+Object.assign(Q[1],{sc:{k:'wa',l:'Bến',r:'Xã vùng hạn mặn',la:'city',ra:'home',d:'48 km',v:[{a:'boat',n:'Lượt đi, xuôi dòng',s:2},{a:'boat',n:'Lượt về, ngược dòng',s:3,w:2,b:1}],f:['Mỗi lượt <b>48 km</b>','Dòng nước <b>4 km/h</b>, chảy từ bến tới xã','Cả đi và về <b>5 giờ</b>'],q:'Hỏi: vận tốc ca nô khi nước yên lặng?',g:'Cho ca nô chạy',m:'Lượt về ngược dòng nên lâu hơn. Tổng cộng 5 giờ.'}});
+Object.assign(Q[2],{sc:{l:'Điểm A',r:'Điểm B',la:'city',ra:'home',d:'210 km',v:[{a:'car',n:'Xe 1, nhanh hơn 5 km/h',s:2,e:.524},{a:'bus',n:'Xe 2',s:2,b:1,e:.476}],f:['Hai nơi cách nhau <b>210 km</b>','Gặp nhau sau <b>2 giờ</b>','Hơn kém vận tốc <b>5 km/h</b>'],q:'Hỏi: vận tốc mỗi xe?',m:'Sau 2 giờ hai xe gặp nhau. Tổng hai quãng đường là 210 km.'}});
+Object.assign(Q[3],{sc:{l:'Kho thuốc',r:'Nơi nhận',la:'city',ra:'home',d:'120 km',v:[{a:'truck',n:'Dự định: đi đều',s:2.5},{a:'truck',n:'Thực tế: dừng 10 phút,<br>rồi tăng 6 km/h',s:2.5,h:1}],f:['Quãng đường <b>120 km</b>','Đi được <b>1 giờ</b> thì dừng <b>10 phút</b>','Đoạn còn lại tăng <b>6 km/h</b>','Vẫn đến <b>đúng hẹn</b>'],q:'Hỏi: vận tốc dự định?',g:'So sánh hai chuyến',m:'Hai chuyến đến cùng lúc. Hình chỉ minh họa, vị trí dừng không theo tỉ lệ.'}});
+Object.assign(Q[4],{sc:{k:'pl',l:'Bắt đầu',r:'Hoàn thành',la:'',ra:'school',d:'600 ngôi sao',v:[{a:'star',n:'Lớp 9A<br>hơn 20 ngôi sao mỗi giờ',s:5},{a:'star',n:'Lớp 9B',s:6}],f:['Mỗi lớp gấp <b>600</b> ngôi sao','Mỗi giờ 9A gấp hơn <b>20</b>','9A xong sớm hơn <b>1 giờ</b>'],q:'Hỏi: mỗi giờ mỗi lớp gấp bao nhiêu?',g:'Cho hai lớp thi gấp',m:'Lớp 9A xong trước, 1 giờ sau lớp 9B mới xong.'}});
+function p5(){const q=Q[c5];$('ps').innerHTML=Q.map((_,i)=>`<button class="g ${S.c5.includes(i)?'done':''}" aria-pressed="${i==c5}" data-i="${i}">Bài ${i+1}</button>`).join('');$('ps').querySelectorAll('button').forEach(b=>b.onclick=()=>{c5=+b.dataset.i;p5()});
+ $('e5').innerHTML=`<h3>${q.n}</h3>${q.me?`<p>${q.t}</p>`:''}<div id="d5"></div><div id="q"></div><div class="ans" id="an"></div><p class="say" id="am" aria-live="polite"></p>`;const num=v=>parseFloat(String(v).replace(',','.')),am=$('am');
+ if(!q.me){scene($('d5'),{t:q.t,...q.sc});$('d5').insertAdjacentHTML('beforeend',`<details class="de"><summary>Làm rõ đề</summary><ul class="kv">${CL[c5].map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('')}</ul></details>`)}
+ if(q.me){const d=S.me||[120,10,24];$('an').innerHTML=['Quãng đường (km)','Nhanh hơn (km/h)','Đến sớm hơn (phút)'].map((l,i)=>`<label for="m${i}">${l}<input id="m${i}" inputmode="decimal" value="${d[i]}"></label>`).join('');
+  const go=()=>{const[s,k,m]=[0,1,2].map(i=>num($('m'+i).value));if(!(s>0&&k>0&&m>0)){$('q').innerHTML='';return say(am,'Nhập ba số lớn hơn 0.','no')}S.me=[s,k,m];save();const v=(k+Math.sqrt(k*k+240*s*k/m))/2;scene($('d5'),two({S:s,d:k,m,t1:s/v,t2:s/(v-k)}));const n=nv,ok=Math.abs(v-Math.round(v))<1e-9;
+   $('q').innerHTML=map(K.reduce((o,x)=>(o[x]={l:LB[x],h:M(N[x])},o),{}),rs(M(`${N.v1} − ${N.v2} = ${n(k)}`),M(`${N.v1} · ${N.t1} = ${n(s)}`),M(`${N.v2} · ${N.t2} = ${n(s)}`),M(`${N.t2} − ${N.t1} = ${F(n(m),60)}`)));
+   say(am,(ok?`Đáp số là số nguyên. Xe 1 đi ${n(v)} km/h, xe 2 đi ${n(v-k)} km/h.`:`Đáp số không nguyên: xe 1 khoảng ${n(v)} km/h, xe 2 khoảng ${n(v-k)} km/h. Đổi một số nếu muốn đáp số nguyên.`)+(v>120?' Vận tốc này vượt 120 km/h, cần đổi số.':v-k<5?' Xe 2 đi dưới 5 km/h, cần đổi số.':''),ok?'ok':'')};[0,1,2].forEach(i=>$('m'+i).oninput=go);return go()}
+ const dr=q.tl?s=>`<p>Dự định</p><div class="tl"><div style="flex:1">${M(F(120,X))}</div></div><p>Thực tế, tính bằng giờ</p><div class="tl">${['Đoạn đầu','Dừng','Đoạn còn lại'].map((l,i)=>`<button class="slot" data-r="${i+1}" style="flex:${[3,1.6,4][i]}"><span>${l}<br>${s(i).includes('slot')?'?':s(i)}</span></button>`).join('')}</div>`:s=>map(K.reduce((o,x)=>(o[x]={l:q.s[x].l,h:M(q.z[x])},o),{}),rs(s(0),s(1),s(2),s(3)));
+ chips($('q'),dr,q.r,q.tl?3:4,'Sơ đồ đã đủ. Lập phương trình ra giấy.',S.c5.includes(c5));
+ $('an').innerHTML=q.a.map((a,i)=>`<label for="a${i}">${a[0]}<input id="a${i}" inputmode="decimal" value="${S.c5.includes(c5)?a[1]:''}"></label>`).join('')+'<button class="b" id="ck">Kiểm tra</button>'+(q.h?'<button class="g" id="hi">Gợi ý</button>':'');
+ say(am,S.c5.includes(c5)?'Đáp số đúng.':'',S.c5.includes(c5)?'ok':'');if(q.h)$('hi').onclick=()=>say(am,q.h);
+ q.a.forEach((_,i)=>{$('a'+i).enterKeyHint='done';$('a'+i).onkeydown=e=>{if(e.key=='Enter'){e.target.blur();$('ck').click()}}});
+ $('ck').onclick=()=>{const bad=q.a.map((a,i)=>num($('a'+i).value)===a[1]?0:a[0]).filter(Boolean);if(bad.length)return say(am,'Chưa đúng: '+bad.join(', ')+'. Thay đáp số vào đề để thử lại.','no');S.c5.includes(c5)||S.c5.push(c5);save();p5()}}
+
+const d2=()=>scene($('d2'),two(PB[S.pb],S.pb==0),0);
+let r2;function all(){p0();['d1','d3','d4','d6'].forEach(i=>scene($(i),two(PB[0],1),i=='d1'));d2();p6();p1();p1t();$('pb').value=S.pb;$('qz').checked=S.qz;r2=engine($('e2'));engine($('e4'),1);p3();p5()}
+$('pb').innerHTML=PB.map((p,i)=>`<option value="${i}">${p.S} km, hơn ${p.d} km/h, sớm ${p.m} phút</option>`).join('');
+$('pb').onchange=e=>{S.pb=+e.target.value;save();r2();d2()};$('qz').onchange=e=>{S.qz=e.target.checked;save()};
+let sure=0;$('rs').onclick=e=>{if(!sure){sure=1;e.target.textContent='Chạm lần nữa để xóa';return}sure=0;e.target.textContent='Xóa bài làm trên máy này';S={c2:{},c4:{},c3:[],c5:[],v:60,pb:0,qz:true};c3=c5=c0=0;c6=1;save();all();view()};
+const PG=['Đọc đề','Vẽ bản đồ','Tìm lối ra','Bác sĩ lời giải','Hai ẩn','Chinh phục','28 cách giải'];
+const prog=()=>{const n2=Object.keys(S.c2[0]||{}).length,n4=WAYS.slice(16).filter(w=>S.c4[w.id]).length;return[S.p0?'Đã đọc':'',S.p1?'Đã xong':'',n2?n2+'/16 cách':'',S.c3.length?S.c3.length+'/6 ca':'',n4?n4+'/12 cách':'',S.c5.length?S.c5.length+'/5 bài':'','']};
+const cur=()=>/^#p[0-6]$/.test(location.hash)?+location.hash[2]:0;
+const view=()=>{const h=cur(),g=prog();document.body.classList.toggle('home',!h);document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id=='p'+h));
+ document.querySelectorAll('nav a').forEach((a,i)=>{i==h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');0});
+ $('bm').innerHTML=`${PG[h]}<small>${g[h]||(h?`Mục ${h}/6`:'Chọn mục')}</small>`;$('bp').href='#p'+Math.max(0,h-1);$('bn').href='#p'+Math.min(6,h+1);$('bp').className=h?'':'off';$('bn').className=h<6?'':'off';
+ $('ml').innerHTML=PG.map((t,i)=>`<a href="#p${i}" ${i==h?'aria-current="page"':''}><b>${i}</b><span>${t}<small>${g[i]}</small></span></a>`).join('');$('ml').querySelectorAll('a').forEach(a=>a.onclick=()=>$('mn').close());
+ $('nz').innerHTML=h<6?`<a class="b" href="#p${h+1}">Sang mục ${h+1}. ${PG[h+1]}</a>`:''};
+$('bm').onclick=()=>$('mn').showModal();$('mx').onclick=()=>$('mn').close();$('mn').onclick=e=>{if(e.target==$('mn'))$('mn').close()};
+addEventListener('hashchange',()=>{if(location.hash=='#p6')p6();view();scrollTo(0,0)});
+onsave=view;history.scrollRestoration='manual';addEventListener('load',()=>setTimeout(()=>scrollTo(0,0)));
+const start=d=>{if(d.S){S=d.S;c3=d.c3;c5=d.c5;c6=d.c6||1;c0=d.c0||0}all();view()};window.claude?.hot?.snapshot(()=>({S,c3,c5,c6,c0}));window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}</script></body></html>
